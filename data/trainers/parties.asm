@@ -1449,6 +1449,7 @@ GruntMGroup:
 	db 18, EKANS
 	db 19, KOFFING
 	db 19, MEOWTH
+	db 19, ODDISH
 	db -1 ; end
 
 	; GRUNTM (3)
@@ -1739,7 +1740,8 @@ BugCatcherGroup:
 	; BUG_CATCHER (1)
 	db "DON@", TRAINERTYPE_NORMAL
 	db  4, LEDYBA
-	db  5, METAPOD
+	db  4, WEEDLE
+	db  5, CATERPIE
 	db  4, SPINARAK
 	db  5, PARAS
 	db -1 ; end
@@ -1763,8 +1765,8 @@ BugCatcherGroup:
 	; BUG_CATCHER (4)
 	db "WADE@", TRAINERTYPE_NORMAL
 	db  7, PARAS
-	db  7, KRABBY
-	db  7, SLUGMA
+	db  7, METAPOD
+	db  7, KAKUNA
 	db  7, VENONAT
 	db -1 ; end
 
